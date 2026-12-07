@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+ 
   <!-- SEO -->
-  <meta name="description" content="Daniel Good: artist and poet based in Victoria, BC. Published in The Malahat Review and The Dalhousie Review.">
+  <meta name="description" content="Daniel Good: artist and poet based in Victoria, BC. Author of Secret Raven (The Porcupine's Quill, 2027). Poems in The Malahat Review, The Dalhousie Review, and CV2.">
   <meta name="author" content="Daniel Good">
-
+ 
   <!-- Open Graph (controls link previews in messages, email, etc.) -->
   <meta property="og:title" content="Daniel Good">
-  <meta property="og:description" content="Poet based in Victoria, BC. Published in The Malahat Review and The Dalhousie Review.">
+  <meta property="og:description" content="Poet based in Victoria, BC. Author of Secret Raven (The Porcupine's Quill, 2027). Poems in The Malahat Review, The Dalhousie Review, and CV2.">
   <meta property="og:url" content="https://danielgood.ca">
   <meta property="og:type" content="website">
-
+ 
   <!-- Canonical URL -->
   <link rel="canonical" href="https://danielgood.ca">
-
+ 
   <title>Daniel Good</title>
   <style>
     @font-face {
@@ -31,7 +31,7 @@
       font-weight: 700;
       font-display: swap;
     }
-
+ 
     @keyframes bgShift {
       0%   { background-color: hsl(18, 70%, 88%); }
       16%  { background-color: hsl(155, 50%, 87%); }
@@ -41,13 +41,13 @@
       83%  { background-color: hsl(340, 55%, 88%); }
       100% { background-color: hsl(18, 70%, 88%); }
     }
-
+ 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
-
+ 
     body {
       animation: bgShift 38s ease-in-out infinite;
       font-family: "iAWriterMono", "Menlo", "Courier New", monospace, system-ui, sans-serif;
@@ -57,47 +57,66 @@
       color: #000;
       min-height: 100vh;
     }
-
+ 
     .doc {
       max-width: 65ch;
       padding: 2.8rem 2.5rem;
       margin: 0 auto;
     }
-
+ 
     .name {
       font-weight: 700;
       text-transform: uppercase;
       margin-bottom: 1.1rem;
     }
-
+ 
     .intro {
       margin-bottom: 1.2rem;
       max-width: 55ch;
       color: rgba(0, 0, 0, 0.75);
     }
-
-    .intro:last-of-type {
-      margin-bottom: 2.8rem;
+ 
+    .book {
+      margin: 1.6rem 0 2.8rem;
+      max-width: 55ch;
+      color: rgba(0, 0, 0, 0.75);
     }
-
+ 
+    .book a {
+      color: #000;
+      text-decoration: none;
+      text-transform: uppercase;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.04em;
+      padding: 0.15rem 0.35rem;
+      margin: 0 -0.05rem;
+      border-radius: 2px;
+      transition: background 0.1s ease;
+    }
+ 
+    .book a:hover {
+      background: rgba(140, 210, 255, 0.55);
+    }
+ 
     .work-list {
       list-style: none;
       margin-bottom: 3rem;
     }
-
+ 
     .work-list li {
       padding: 0.15rem 0.4rem;
       margin: 0 -0.4rem;
       border-radius: 2px;
       transition: background 0.1s ease;
     }
-
+ 
     .work-list li:nth-child(1):hover { background: rgba(255, 221, 87, 0.55); }
     .work-list li:nth-child(2):hover { background: rgba(152, 230, 200, 0.55); }
     .work-list li:nth-child(3):hover { background: rgba(255, 175, 168, 0.55); }
     .work-list li:nth-child(4):hover { background: rgba(185, 170, 255, 0.55); }
     .work-list li:nth-child(5):hover { background: rgba(140, 210, 255, 0.55); }
-
+ 
     .row {
       display: flex;
       align-items: baseline;
@@ -106,24 +125,24 @@
       text-decoration: none;
       color: inherit;
     }
-
+ 
     .left-label {
       flex-shrink: 0;
       color: rgba(0, 0, 0, 0.45);
       white-space: nowrap;
     }
-
+ 
     .dashes {
       flex: 1;
       overflow: hidden;
       white-space: nowrap;
       color: rgba(0, 0, 0, 0.2);
     }
-
+ 
     .dashes::after {
       content: "————————————————————————————————————————————————————————————————";
     }
-
+ 
     .piece-title {
       flex-shrink: 0;
       text-transform: uppercase;
@@ -131,13 +150,13 @@
       font-size: 0.9rem;
       letter-spacing: 0.04em;
     }
-
+ 
     .site-footer {
       display: flex;
       justify-content: flex-end;
       padding-top: 0.5rem;
     }
-
+ 
     #contact-link {
       color: #000;
       text-decoration: none;
@@ -149,11 +168,11 @@
       transition: background 0.1s ease;
       cursor: pointer;
     }
-
+ 
     #contact-link:hover {
       background: rgba(185, 170, 255, 0.55);
     }
-
+ 
     /* Mobile */
     @media (max-width: 480px) {
       body {
@@ -174,7 +193,15 @@
     <p class="name">Daniel Good</p>
     <p class="intro">Artist and poet, who makes his home on the traditional lands of lək̓ʷəŋən speaking peoples, today known as the Esquimalt and Songhees Nations (Victoria, BC).</p>
     <p class="intro">His work takes many forms, including collage, portraiture, sonnets, and free verse, emerging from the interstices of his Jewish, Sḵwx̱wú7mesh, and literary heritage.</p>
+    <p class="book">His debut collection, <a href="https://ghp-pql.com/products/secret-raven" target="_blank" rel="noopener">Secret Raven</a>, is forthcoming from The Porcupine's Quill in April 2027.</p>
     <ul class="work-list">
+      <li>
+        <a class="row" href="https://contemporaryverse2.ca/" target="_blank" rel="noopener">
+          <span class="left-label">CV2</span>
+          <span class="dashes"></span>
+          <span class="piece-title">Oxen Free</span>
+        </a>
+      </li>
       <li>
         <a class="row" href="https://www.malahatreview.ca/issues/235.html" target="_blank" rel="noopener">
           <span class="left-label">The Malahat Review</span>
@@ -201,7 +228,7 @@
       <a id="contact-link" href="#">Contact</a>
     </div>
   </div>
-
+ 
   <script>
     // Email assembled at runtime — not visible as plain text in page source
     const u = "somesaygreat";
@@ -210,4 +237,5 @@
     link.href = "mailto:" + u + "@" + d;
   </script>
 </body>
+</html>
 </html>
